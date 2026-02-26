@@ -1,0 +1,11 @@
+{% block body %}
+    {{ form_start(form) }}
+    <button type="submit">Create</button>
+    {{ form_end(form) }}
+
+    {% if preview %}
+        <span style="color: green;">
+            {{ preview }}
+        </span>
+    {% endif %}
+{% endblock %}
